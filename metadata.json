@@ -1,0 +1,6 @@
+{
+  "name": "A Christmas Wish",
+  "description": "An illustrated bilingual English-Chinese learning short video player for A Christmas Wish with synchronized subtitles, narration, vocabulary audio, and video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
